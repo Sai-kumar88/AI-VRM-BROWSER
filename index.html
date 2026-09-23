@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VAPS AI Digital Campus | Transforming Education</title>
+  <meta name="description"
+    content="VAPS AI Digital Campus Transforming Education. Empowering Generations Through AI, Technology & Knowledge. 25+ Years, 6000+ Institutions.">
+  <meta property="og:title" content="VAPS AI Digital Campus - Home">
+  <meta property="og:image" content="images/vaps_25years.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/vaps_25years_transparent.png">
+
+  <!-- Google Fonts: Roboto & Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=22">
+</head>
+
+<body>
+
+  <!-- Main Navigation Bar matching Google Site Reference -->
+  <header class="site-header" id="main-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo page-tab-link" data-page="home">
+        <img src="images/vaps_25years_transparent.png" alt="VAPS 25 Years" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">VAPS Technosoft</span>
+          <span class="logo-sub">AI-VRM DIGITAL CAMPUS</span>
+        </div>
+      </a>
+
+      <!-- Page Navigation Tabs (Matching Reference Browser Menu) -->
+      <nav class="main-nav" id="main-navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link page-tab-link active" data-page="home">Home</a></li>
+          <li><a href="#elite" class="nav-link page-tab-link" data-page="elite">Elite</a></li>
+          <li><a href="#delite" class="nav-link page-tab-link" data-page="delite">Delite</a></li>
+          <li><a href="#exam" class="nav-link page-tab-link" data-page="exam">Exam Module</a></li>
+          <li><a href="#fees" class="nav-link page-tab-link" data-page="fees">Fees</a></li>
+          <li><a href="#library" class="nav-link page-tab-link" data-page="library">Library</a></li>
+          <li><a href="#inventory" class="nav-link page-tab-link" data-page="inventory">Inventory</a></li>
+          <li><a href="#hrms" class="nav-link page-tab-link" data-page="hrms">HRMS</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-header-demo" id="open-demo-modal-btn">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span>Book a Demo</span>
+          <i class="fa-solid fa-arrow-right btn-arrow"></i>
+        </button>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <img src="images/vaps_25years_transparent.png" alt="VAPS 25 Years" class="logo-img">
+        <span class="logo-title">VAPS Technosoft</span>
+      </div>
+      <button class="drawer-close" id="mobile-drawer-close">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="#home" class="drawer-link page-tab-link active" data-page="home">Home</a></li>
+      <li><a href="#elite" class="drawer-link page-tab-link" data-page="elite">elite package</a></li>
+      <li><a href="#delite" class="drawer-link page-tab-link" data-page="delite">delite package</a></li>
+      <li><a href="#exam" class="drawer-link page-tab-link" data-page="exam">EXAM MODULE</a></li>
+      <li><a href="#fees" class="drawer-link page-tab-link" data-page="fees">FEES MANAGEMENT</a></li>
+      <li><a href="#library" class="drawer-link page-tab-link" data-page="library">LIBRARY</a></li>
+      <li><a href="#inventory" class="drawer-link page-tab-link" data-page="inventory">INVENTORY</a></li>
+      <li><a href="#hrms" class="drawer-link page-tab-link" data-page="hrms">HRMS & PAYROLL</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="images/AIVRM 12.11.2025 1 (1).pdf" download class="btn btn-outline btn-block"
+        style="margin-bottom:10px;">
+        <i class="fa-solid fa-download"></i> Download Brochure
+      </a>
+      <button class="btn btn-primary btn-block" id="mobile-demo-btn">
+        <i class="fa-solid fa-calendar-check"></i> Book a Demo
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         PAGE VIEW 1: HOME
+         ========================================================================== -->
+    <div class="app-page-view active" id="view-home">
+
+      <!-- ==========================================================================
+           ANIMATED FIRST PAGE: VAPS Intelligent Education ERP Showcase
+           ========================================================================== -->
+      <!-- ==========================================================================
+           FIRST PAGE: ANIMATED VISUAL SHOWCASE OF FIRST IMAGE.PNG
+           ========================================================================== -->
+      <section class="animated-image-hero-section" id="hero-animated">
+        <div class="hero-glow-sphere sphere-1"></div>
+        <div class="hero-glow-sphere sphere-2"></div>
+        <div class="hero-glow-sphere sphere-3"></div>
+
+        <div class="animated-poster-wrapper video-poster-wrapper">
+          <!-- Animated Video Frame with Cyber Aura & Floating Levitation -->
+          <div class="animated-poster-stage" id="poster-tilt-stage">
+            <div class="animated-poster-frame video-frame" onclick="openDemoModal('Hero Video')"
+              title="Click to Request a Live Demo">
+              <!-- Animated Continuous Border Glow -->
+              <div class="poster-cyber-border"></div>
+
+              <!-- Shimmer light reflection sweep effect -->
+              <div class="poster-shimmer-sweep"></div>
+
+              <!-- Ambient particle sparkles -->
+              <div class="poster-particle p1"></div>
+              <div class="poster-particle p2"></div>
+              <div class="poster-particle p3"></div>
+              <div class="poster-particle p4"></div>
+
+              <!-- FIRST IMAGE VIDEO (Uploaded video showcase) -->
+              <video class="animated-first-video" id="hero-video-player" src="images/FIRST IMAGE VIDEO.mp4"
+                poster="images/FIRST IMAGE.png" autoplay loop muted playsinline preload="auto">
+                <source src="images/FIRST IMAGE VIDEO.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+
+            <!-- Prominent Book a Demo Action Button -->
+            <div class="hero-video-actions text-center">
+              <button class="btn btn-primary btn-lg" onclick="openDemoModal('Hero Video CTA')" id="hero-demo-trigger">
+                <i class="fa-solid fa-calendar-check"></i> Book a Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honouring the VAPS Legacy of Innovation (Pure Image Carousel with Side Buttons, NO Count) -->
+      <section class="legacy-carousel-section section-padding bg-alt" id="legacy">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Honouring the VAPS Legacy of Innovation</h2>
+            <p class="section-desc">Messages and blessings from esteemed leaders, patrons, and visionaries commending
+              VAPS Technosoft.</p>
+          </div>
+
+          <!-- Pure Image Carousel: Side-by-Side Images & Arrow Buttons (NO COUNT) -->
+          <div class="pure-image-carousel-wrapper">
+            <div class="pure-carousel-stage">
+              <!-- Left Arrow Button (<) -->
+              <button class="pure-nav-btn prev-btn" id="legacy-prev-btn" aria-label="Previous image"
+                title="Previous (&lt;)">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+
+              <!-- Image Viewport (ONLY IMAGES) -->
+              <div class="pure-slider-viewport" id="legacy-slider-viewport">
+                <div class="pure-slider-track" id="legacy-slider-track">
+
+                  <div class="pure-slide active" data-index="0">
+                    <img src="images/legacy1.jpg" alt="Legacy Message 1 - Sri Ramakrishna Ashrama"
+                      class="pure-slide-img" data-zoom="images/legacy1.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="1">
+                    <img src="images/legacy2.jpg" alt="Legacy Message 2 - Sri D. V. Sadananda Gowda"
+                      class="pure-slide-img" data-zoom="images/legacy2.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="2">
+                    <img src="images/legacy3.jpg" alt="Legacy Message 3 - Sri V. Somanna" class="pure-slide-img"
+                      data-zoom="images/legacy3.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="3">
+                    <img src="images/legacy4.jpg" alt="Legacy Message 4 - Prof. Dr. C. N. Manjunath"
+                      class="pure-slide-img" data-zoom="images/legacy4.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="4">
+                    <img src="images/legacy5.jpg" alt="Legacy Message 5 - Justice B. S. Patil" class="pure-slide-img"
+                      data-zoom="images/legacy5.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="5">
+                    <img src="images/legacy6.jpg" alt="Legacy Message 6" class="pure-slide-img"
+                      data-zoom="images/legacy6.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="6">
+                    <img src="images/legacy7.jpg" alt="Legacy Message 7" class="pure-slide-img"
+                      data-zoom="images/legacy7.jpg">
+                  </div>
+
+                  <div class="pure-slide" data-index="7">
+                    <img src="images/legacy8.jpg" alt="Legacy Message 8" class="pure-slide-img"
+                      data-zoom="images/legacy8.jpg">
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Right Arrow Button (>) -->
+              <button class="pure-nav-btn next-btn" id="legacy-next-btn" aria-label="Next image" title="Next (&gt;)">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+
+            <!-- Dots Only (NO COUNT AS REQUESTED) -->
+            <div class="pure-carousel-footer">
+              <div class="carousel-dots-wrap" id="legacy-dots-wrap">
+                <button class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+                <button class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
+                <button class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+                <button class="carousel-dot" data-index="3" aria-label="Slide 4"></button>
+                <button class="carousel-dot" data-index="4" aria-label="Slide 5"></button>
+                <button class="carousel-dot" data-index="5" aria-label="Slide 6"></button>
+                <button class="carousel-dot" data-index="6" aria-label="Slide 7"></button>
+                <button class="carousel-dot" data-index="7" aria-label="Slide 8"></button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Explore Our Solutions Section -->
+      <section class="solutions-overview-section section-padding" id="solutions">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Explore Our Solutions</h2>
+            <p class="section-desc">AI-VRM is VAPS' intelligent ERP platform that unifies academics, administration,
+              finance, and communication into one seamless, digital ecosystem.</p>
+          </div>
+
+          <div class="solutions-grid">
+            <div class="solution-card glass-card page-tab-link" data-page="exam">
+              <div class="sol-icon"><i class="fa-solid fa-file-pen"></i></div>
+              <h3>EXAM MODULE</h3>
+              <p>Automated timetable generation, hall tickets, continuous evaluations, OBE grading, and instantaneous
+                result processing.</p>
+              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="solution-card glass-card page-tab-link" data-page="fees">
+              <div class="sol-icon"><i class="fa-solid fa-credit-card"></i></div>
+              <h3>FEES MANAGEMENT</h3>
+              <p>Multi-channel payment gateways, automated receipts, bi-directional Tally integration, scholarship
+                tracking, and SMS defaulter alerts.</p>
+              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="solution-card glass-card page-tab-link" data-page="library">
+              <div class="sol-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+              <h3>DIGITAL LIBRARY</h3>
+              <p>Barcode & RFID book issue, OPAC catalogue, e-book repository, automated overdue fines, and national
+                library sync.</p>
+              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="solution-card glass-card page-tab-link" data-page="inventory">
+              <div class="sol-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+              <h3>INVENTORY & ASSETS</h3>
+              <p>Centralized procurement, purchase orders, vendor evaluation, stock audits, QR-code asset tagging, and
+                departmental distribution.</p>
+              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="solution-card glass-card page-tab-link" data-page="hrms">
+              <div class="sol-icon"><i class="fa-solid fa-users-gear"></i></div>
+              <h3>HRMS & PAYROLL</h3>
+              <p>Biometric attendance integration, leave management, automated payslips, PF/ESI deductions, and faculty
+                performance appraisals.</p>
+              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+
+            <div class="solution-card glass-card page-tab-link" data-page="elite">
+              <div class="sol-icon"><i class="fa-solid fa-crown"></i></div>
+              <h3>AI-VRM SUITE (BOOT / SAAS)</h3>
+              <p>Biometric multi-face attendance, mobile apps for parents and teachers, bus GPS fleet tracking, and
+                NAAC/NBA intelligence.</p>
+              <span class="sol-link">View Packages <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Choose the Package That Fits Your Institution (Matching Reference Buttons) -->
+      <section class="packages-choice-section section-padding bg-alt">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Choose the Package That Fits Your Institution</h2>
+            <p class="section-desc">Every institution is unique. That's why VAPS offers flexible packages that can be
+              tailored to your operational needs, goals, and future growth.</p>
+          </div>
+
+          <div class="choice-boxes-grid">
+            <!-- Elite Package Choice Box -->
+            <div class="choice-box glass-card page-tab-link" data-page="elite" style="cursor: pointer;">
+              <div class="choice-box-img-wrap">
+                <img src="images/vaps_elite_package.jpg" alt="VAPS Elite Package Poster Preview" class="choice-box-thumb">
+              </div>
+              <div class="choice-badge">BOOT MODEL</div>
+              <h3>VAPS Boot Elite Plus Package</h3>
+              <button class="btn btn-primary btn-block page-tab-link" data-page="elite">
+                Explore ELITE PACKAGE -&gt;
+              </button>
+              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Elite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.85rem;" onclick="event.stopPropagation();">
+                <i class="fa-solid fa-file-pdf text-red"></i> VAPS_Digital_Campus_Elite_Package_Proposal.pdf
+              </a>
+            </div>
+
+            <!-- Delite Package Choice Box -->
+            <div class="choice-box glass-card page-tab-link" data-page="delite" style="cursor: pointer;">
+              <div class="choice-box-img-wrap">
+                <img src="images/vaps_delite_package.jpg" alt="VAPS Delite Package Poster Preview" class="choice-box-thumb">
+              </div>
+              <div class="choice-badge badge-cyan">SAAS MODEL</div>
+              <h3>VAPS Delite Package</h3>
+              <button class="btn btn-outline btn-block page-tab-link" data-page="delite">
+                Explore DELITE PACKAGE -&gt;
+              </button>
+              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Delite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.85rem;" onclick="event.stopPropagation();">
+                <i class="fa-solid fa-file-pdf text-red"></i> VAPS_Digital_Campus_Delite_Package_Proposal.pdf
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trusted by Leading Institutions (Full Images from Folder) -->
+      <section class="trust-showcase-section section-padding" id="trusted">
+        <div class="container">
+          <div class="section-header text-center">
+            <div class="intro-headline-badge">
+              <span>DRIVING DIGITAL TRANSFORMATION, DELIVERING EXCELLENCE</span>
+            </div>
+            <h2 class="section-title">Trusted by Leading Institutions</h2>
+            <p class="section-desc">Over 6,000 institutions across India trust VAPS for enterprise reliability, speed,
+              and continuous support.</p>
+          </div>
+
+          <!-- Pure Image Carousel: Side-by-Side Images & Arrow Buttons (Slide-by-Slide, NO COUNT) -->
+          <div class="pure-image-carousel-wrapper trust-carousel-wrapper">
+            <div class="pure-carousel-stage">
+              <!-- Left Arrow Button (<) -->
+              <button class="pure-nav-btn prev-btn" id="trust-prev-btn" aria-label="Previous institutional endorsement"
+                title="Previous (&lt;)">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+
+              <!-- Image Viewport (ONLY IMAGES) -->
+              <div class="pure-slider-viewport" id="trust-slider-viewport">
+                <div class="pure-slider-track" id="trust-slider-track">
+
+                  <div class="pure-slide trust-slide active" data-index="0">
+                    <img src="images/vaps_trust1.jpg"
+                      alt="Trusted by Leading Institutions - Hutchings, St. James, St. Thomas, TMAES"
+                      class="pure-slide-img" data-zoom="images/vaps_trust1.jpg">
+                  </div>
+
+                  <div class="pure-slide trust-slide" data-index="1">
+                    <img src="images/vaps_trust2.png"
+                      alt="Trusted by Leading Institutions - Janaseva Vidyakendra, Jesus Sacred Heart, Prashanthi Balamandira, Viswesaraiah"
+                      class="pure-slide-img" data-zoom="images/vaps_trust2.png">
+                  </div>
+
+                  <div class="pure-slide trust-slide" data-index="2">
+                    <img src="images/vaps_trust3.png"
+                      alt="Trusted by Leading Institutions - Tagore Memorial, Nagarjuna Pre-University, Nagarjuna Degree College"
+                      class="pure-slide-img" data-zoom="images/vaps_trust3.png">
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Right Arrow Button (>) -->
+              <button class="pure-nav-btn next-btn" id="trust-next-btn" aria-label="Next institutional endorsement"
+                title="Next (&gt;)">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+
+            <!-- Dots Only (NO COUNT AS REQUESTED) -->
+            <div class="pure-carousel-footer">
+              <div class="carousel-dots-wrap" id="trust-dots-wrap">
+                <button class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+                <button class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
+                <button class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+              </div>
+            </div>
+
+            <div class="pkg-poster-actions" style="margin-top: 24px;">
+              <button class="btn btn-outline btn-lg"
+                onclick="openLightbox(document.querySelector('.trust-slide.active img')?.src || 'images/vaps_trust1.jpg', 'Trusted by Leading Institutions')">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> View Current Poster High-Res
+              </button>
+              <button class="btn btn-primary btn-lg" onclick="openDemoModal()">
+                <i class="fa-solid fa-bolt"></i> Interested in Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 2: ELITE PACKAGE (Shows Elite Images when clicked)
+         ========================================================================== -->
+    <div class="app-page-view" id="view-elite">
+      <section class="package-page-hero">
+        <div class="container text-center">
+          <span class="pkg-page-tag">COMPREHENSIVE TURNKEY BOOT MODEL</span>
+          <h1 class="pkg-page-title">VAPS DIGITAL CAMPUS : ELITE PACKAGE</h1>
+          <p class="pkg-page-desc">
+            The Company installs, delivers, and commissions the complete BOOT Model Digital Campus, providing dedicated
+            server hardware, on-premise resident engineers, full ERP software, and back-office support.
+          </p>
+
+          <!-- Pure Image Carousel: Side-by-Side Elite Images & Arrow Buttons (NO COUNT) -->
+          <div class="pure-image-carousel-wrapper elite-carousel-wrapper">
+            <div class="pure-carousel-stage">
+              <!-- Left Arrow Button (<) -->
+              <button class="pure-nav-btn prev-btn" id="elite-prev-btn" aria-label="Previous elite image"
+                title="Previous (&lt;)">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+
+              <!-- Image Viewport (ONLY IMAGES) -->
+              <div class="pure-slider-viewport" id="elite-slider-viewport">
+                <div class="pure-slider-track" id="elite-slider-track">
+
+                  <div class="pure-slide elite-slide active" data-index="0">
+                    <img src="images/elite_1.png" alt="VAPS Elite - Intelligent ERP Built for Modern Education"
+                      class="pure-slide-img" data-zoom="images/elite_1.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="1">
+                    <img src="images/elite_2.png" alt="VAPS Elite - AI Smart Board" class="pure-slide-img"
+                      data-zoom="images/elite_2.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="2">
+                    <img src="images/elite_3.png" alt="VAPS Elite - Kiosk Smart Interaction" class="pure-slide-img"
+                      data-zoom="images/elite_3.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="3">
+                    <img src="images/elite_4.png" alt="VAPS Elite - GPS Transport Fleet Tracking" class="pure-slide-img"
+                      data-zoom="images/elite_4.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="4">
+                    <img src="images/elite_5.png" alt="VAPS Elite - AI Camera Intelligent Surveillance"
+                      class="pure-slide-img" data-zoom="images/elite_5.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="5">
+                    <img src="images/elite_6.png" alt="VAPS Elite - Digital Signage Communication"
+                      class="pure-slide-img" data-zoom="images/elite_6.png">
+                  </div>
+
+                  <div class="pure-slide elite-slide" data-index="6">
+                    <img src="images/vaps_elite_package.jpg" alt="VAPS Elite Package Full Specifications Poster"
+                      class="pure-slide-img" data-zoom="images/vaps_elite_package.jpg">
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Right Arrow Button (>) -->
+              <button class="pure-nav-btn next-btn" id="elite-next-btn" aria-label="Next elite image"
+                title="Next (&gt;)">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+
+            <!-- Dots Only (NO COUNT AS REQUESTED) -->
+            <div class="pure-carousel-footer">
+              <div class="carousel-dots-wrap" id="elite-dots-wrap">
+                <button class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+                <button class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
+                <button class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+                <button class="carousel-dot" data-index="3" aria-label="Slide 4"></button>
+                <button class="carousel-dot" data-index="4" aria-label="Slide 5"></button>
+                <button class="carousel-dot" data-index="5" aria-label="Slide 6"></button>
+                <button class="carousel-dot" data-index="6" aria-label="Slide 7"></button>
+              </div>
+            </div>
+
+            <div class="pkg-poster-actions" style="margin-top: 24px;">
+              <button class="btn btn-primary btn-lg"
+                onclick="openLightbox('images/vaps_elite_package.jpg', 'VAPS Boot Elite Plus Package Specifications')">
+                <i class="fa-solid fa-magnifying-glass-plus"></i> View Package Specifications
+              </button>
+              <button class="btn btn-outline btn-lg" onclick="openDemoModal('VAPS Boot Elite Plus Package')">
+                <i class="fa-solid fa-file-signature"></i> Inquire for Elite Package
+              </button>
+            </div>
+          </div>
+
+          <!-- Downside: Elite Package PDF -->
+          <div class="package-pdf-downside" style="margin-top: 36px;">
+            <div style="display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; flex-wrap: wrap;">
+              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf"
+                download="VAPS_Digital_Campus_Elite_Package_Proposal.pdf" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-file-pdf"></i> Download VAPS_Digital_Campus_Elite_Package_Proposal.pdf
+              </a>
+              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf" target="_blank"
+                class="btn btn-secondary btn-lg">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
+              </a>
+            </div>
+            <div class="pdf-frame-wrapper" style="height: 85vh; min-height: 720px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.15); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
+              <iframe src="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf#toolbar=1"
+                class="pdf-interactive-frame" style="width: 100%; height: 100%; border: none; display: block;" title="VAPS Elite Package Proposal PDF" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <!-- Quick Switch to Delite -->
+          <div class="switch-package-bar" style="margin-top: 32px;">
+            <span>Looking for Cloud SaaS deployment?</span>
+            <button class="btn btn-secondary page-tab-link" data-page="delite">
+              View VAPS Delite Package <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 3: DELITE PACKAGE (Shows Delite Images when clicked)
+         ========================================================================== -->
+    <div class="app-page-view" id="view-delite">
+      <section class="package-page-hero">
+        <div class="container text-center">
+          <span class="pkg-page-tag badge-cyan">SCALABLE CLOUD SAAS MODEL</span>
+          <h1 class="pkg-page-title">VAPS DIGITAL CAMPUS : DELITE PACKAGE</h1>
+          <p class="pkg-page-desc">
+            A smart, AI-enabled school management solution built for institutions with student strengths of 600 and
+            above. Combines core AI-VRM ERP suite with SMS, mobile apps, and secure cloud hosting.
+          </p>
+
+          <!-- Delite Package Official Poster (Original Image as Provided) -->
+          <div class="pkg-image-showcase">
+            <div class="pkg-poster-wrap glass-card">
+              <img src="images/vaps_delite_package.jpg" alt="VAPS Delite Package Specifications"
+                class="pkg-poster-full-img" data-zoom="images/vaps_delite_package.jpg"
+                onclick="openLightbox('images/vaps_delite_package.jpg', 'VAPS Delite Package Specifications')">
+              <div class="pkg-poster-actions">
+                <button class="btn btn-primary btn-lg"
+                  onclick="openLightbox('images/vaps_delite_package.jpg', 'VAPS Delite Package Specifications')">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Full-Size Poster
+                </button>
+                <button class="btn btn-outline btn-lg" onclick="openDemoModal('VAPS Delite Package')">
+                  <i class="fa-solid fa-file-signature"></i> Inquire for Delite Package
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Downside: Delite Package PDF -->
+          <div class="package-pdf-downside" style="margin-top: 36px;">
+            <div style="display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; flex-wrap: wrap;">
+              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf"
+                download="VAPS_Digital_Campus_Delite_Package_Proposal.pdf" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-file-pdf"></i> Download VAPS_Digital_Campus_Delite_Package_Proposal.pdf
+              </a>
+              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf" target="_blank"
+                class="btn btn-secondary btn-lg">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
+              </a>
+            </div>
+            <div class="pdf-frame-wrapper" style="height: 85vh; min-height: 720px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(0, 210, 255, 0.25); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
+              <iframe src="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf#toolbar=1"
+                class="pdf-interactive-frame" style="width: 100%; height: 100%; border: none; display: block;" title="VAPS Delite Package Proposal PDF" loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <!-- Quick Switch to Elite -->
+          <div class="switch-package-bar">
+            <span>Looking for complete on-site turnkey BOOT with hardware & resident engineer?</span>
+            <button class="btn btn-secondary page-tab-link" data-page="elite">
+              View VAPS Elite Package <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 4: EXAM MODULE
+         ========================================================================== -->
+    <div class="app-page-view" id="view-exam">
+      <section class="module-page-view section-padding">
+        <div class="container text-center">
+          <span class="module-view-badge">ACADEMIC EXCELLENCE</span>
+          <h1 class="module-view-title">EXAMINATION & EVALUATION MODULE</h1>
+          <p class="module-view-desc">
+            End-to-end examination automation supporting CBSE, ICSE, State Boards, Autonomous Universities, and OBE
+            frameworks with automated marks processing.
+          </p>
+
+          <div class="module-feature-cards">
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-calendar-check"></i>
+              <h3>Timetable & Hall Tickets</h3>
+              <p>Automated clash-free exam scheduling, room allocation, seating plans, and digital hall ticket
+                generation.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-calculator"></i>
+              <h3>OBE & Continuous Evaluation</h3>
+              <p>Formative & summative assessment mapping with outcome-based education (OBE) course outcome attainment.
+              </p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-award"></i>
+              <h3>1-Click Report Cards</h3>
+              <p>Instantaneous multi-format report cards with bar codes, digital signatures, and direct parent mobile
+                app delivery.</p>
+            </div>
+          </div>
+
+          <div class="module-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="openDemoModal('Examination Module')">
+              <i class="fa-solid fa-laptop-code"></i> Request Exam Module Demo
+            </button>
+            <button class="btn btn-secondary btn-lg page-tab-link" data-page="home">
+              <i class="fa-solid fa-house"></i> Back to Home
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 5: FEES MANAGEMENT
+         ========================================================================== -->
+    <div class="app-page-view" id="view-fees">
+      <section class="module-page-view section-padding">
+        <div class="container text-center">
+          <span class="module-view-badge">FINANCIAL GOVERNANCE</span>
+          <h1 class="module-view-title">FEES REGISTRATION & MANAGEMENT</h1>
+          <p class="module-view-desc">
+            Comprehensive financial lifecycle management featuring dynamic fee structures, concession rules,
+            multi-channel gateways, and direct Tally synchronisation.
+          </p>
+
+          <div class="module-feature-cards">
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+              <h3>Multi-Gateway Payments</h3>
+              <p>Seamless UPI, QR Code, Net Banking, and Card collections with 0% reconciliation delays.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-arrow-right-arrow-left"></i>
+              <h3>Bi-Directional Tally Sync</h3>
+              <p>Direct posting into Tally ERP/Prime vouchers for accurate institutional accounting and audit
+                compliance.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-bell"></i>
+              <h3>Automated Reminders</h3>
+              <p>Scheduled SMS and WhatsApp reminders for overdue instalments, eliminating bad debts.</p>
+            </div>
+          </div>
+
+          <div class="module-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="openDemoModal('Fees Management')">
+              <i class="fa-solid fa-laptop-code"></i> Request Fees Module Demo
+            </button>
+            <button class="btn btn-secondary btn-lg page-tab-link" data-page="home">
+              <i class="fa-solid fa-house"></i> Back to Home
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 6: LIBRARY
+         ========================================================================== -->
+    <div class="app-page-view" id="view-library">
+      <section class="module-page-view section-padding">
+        <div class="container text-center">
+          <span class="module-view-badge">KNOWLEDGE RESOURCE</span>
+          <h1 class="module-view-title">DIGITAL LIBRARY MANAGEMENT (ILMS)</h1>
+          <p class="module-view-desc">
+            Automate library acquisitions, cataloguing, circulation, and digital repository access with barcode and RFID
+            integration.
+          </p>
+
+          <div class="module-feature-cards">
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-barcode"></i>
+              <h3>Barcode / RFID Circulation</h3>
+              <p>Speedy book issue, return, and renewals with contactless RFID scanners and smart cards.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <h3>Web OPAC Search</h3>
+              <p>Students and faculty can search books, check availability, and reserve titles from mobile devices.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-cloud-arrow-down"></i>
+              <h3>E-Library & Digital Vault</h3>
+              <p>Host digital question papers, university syllabus notes, and research journals in one secure portal.
+              </p>
+            </div>
+          </div>
+
+          <div class="module-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="openDemoModal('Library Management')">
+              <i class="fa-solid fa-laptop-code"></i> Request Library Demo
+            </button>
+            <button class="btn btn-secondary btn-lg page-tab-link" data-page="home">
+              <i class="fa-solid fa-house"></i> Back to Home
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 7: INVENTORY
+         ========================================================================== -->
+    <div class="app-page-view" id="view-inventory">
+      <section class="module-page-view section-padding">
+        <div class="container text-center">
+          <span class="module-view-badge">SUPPLY CHAIN & ASSETS</span>
+          <h1 class="module-view-title">CAMPUS INVENTORY & PROCUREMENT</h1>
+          <p class="module-view-desc">
+            Track assets, lab equipment, uniforms, books, and stationeries with purchase order workflows and
+            depreciation registers.
+          </p>
+
+          <div class="module-feature-cards">
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <h3>Purchase Order & Indents</h3>
+              <p>Departmental indents, quotation comparisons, purchase orders, and good receipt notes (GRN).</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-qrcode"></i>
+              <h3>Fixed Asset Tagging</h3>
+              <p>QR code and barcode tracking for lab equipment, computers, projectors, and campus furniture.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-chart-line"></i>
+              <h3>Stock Reorder & Auditing</h3>
+              <p>Automated alerts when stock hits minimum buffer levels, preventing shortages during peak admission
+                seasons.</p>
+            </div>
+          </div>
+
+          <div class="module-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="openDemoModal('Inventory Management')">
+              <i class="fa-solid fa-laptop-code"></i> Request Inventory Demo
+            </button>
+            <button class="btn btn-secondary btn-lg page-tab-link" data-page="home">
+              <i class="fa-solid fa-house"></i> Back to Home
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==========================================================================
+         PAGE VIEW 8: HRMS & PAYROLL
+         ========================================================================== -->
+    <div class="app-page-view" id="view-hrms">
+      <section class="module-page-view section-padding">
+        <div class="container text-center">
+          <span class="module-view-badge">STAFF GOVERNANCE</span>
+          <h1 class="module-view-title">HRMS & BIOMETRIC PAYROLL</h1>
+          <p class="module-view-desc">
+            Complete faculty and staff lifecycle management from onboarding to biometric punch-in, leave workflows, and
+            automated salary disbursements.
+          </p>
+
+          <div class="module-feature-cards">
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-fingerprint"></i>
+              <h3>Biometric Sync</h3>
+              <p>Live punch-in logs from biometric and face scanners synced directly with daily attendance and leave
+                balance.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-file-invoice"></i>
+              <h3>Automated Payslips</h3>
+              <p>Calculate earnings, deductions, PF, ESI, and professional tax in one click with encrypted PDF payslip
+                generation.</p>
+            </div>
+            <div class="mfc-card glass-card">
+              <i class="fa-solid fa-clipboard-user"></i>
+              <h3>Faculty Appraisal</h3>
+              <p>Student feedback collection, workload calculation, academic output tracking, and promotion matrices.
+              </p>
+            </div>
+          </div>
+
+          <div class="module-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="openDemoModal('HRMS & Payroll')">
+              <i class="fa-solid fa-laptop-code"></i> Request HRMS Demo
+            </button>
+            <button class="btn btn-secondary btn-lg page-tab-link" data-page="home">
+              <i class="fa-solid fa-house"></i> Back to Home
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- VAPS Office Location Section (Bangalore Corporate Office) -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="intro-headline-badge">
+            <span>CORPORATE HEADQUARTERS</span>
+          </div>
+          <h2 class="section-title">Our Office Location</h2>
+          <p class="section-desc">Connect directly with our Bangalore headquarters for campus technology consultations.
+          </p>
+        </div>
+
+        <div class="office-location-card glass-card">
+          <div class="office-grid">
+            <div class="office-image-wrap">
+              <img src="images/vaps_corporate_office.jpg" alt="VAPS Corporate Office Bangalore" class="office-img"
+                data-zoom="images/vaps_corporate_office.jpg">
+              <div class="office-badge-overlay">
+                <i class="fa-solid fa-building"></i> Bangalore Headquarters
+              </div>
+            </div>
+
+            <div class="office-details-wrap">
+              <div class="office-brand">
+                <img src="images/vaps_25years_transparent.png" alt="VAPS 25 Years" class="office-logo">
+                <div>
+                  <h3>VAPS Technosoft Pvt. Ltd.</h3>
+                  <span class="text-cyan">AI-VRM Digital Campus</span>
+                </div>
+              </div>
+
+              <ul class="office-contact-list">
+                <li>
+                  <i class="fa-solid fa-location-dot text-cyan"></i>
+                  <div>
+                    <strong>Head Office:</strong>
+                    <span>#72, 1st Floor, 14th Main, 2nd Stage, West of Chord Road, Mahalakshmipuram, Bangalore - 560
+                      086, Karnataka, India.</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-phone text-cyan"></i>
+                  <div>
+                    <strong>Direct Telephones:</strong>
+                    <span>+91 80 2315 0000 / +91 80 2319 0000</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope text-cyan"></i>
+                  <div>
+                    <strong>Email:</strong>
+                    <span>info@vapstechnosoft.com / sales@vapstechnosoft.com</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="office-action-row">
+                <button class="btn btn-primary btn-lg" onclick="openDemoModal('Office Location')">
+                  <i class="fa-solid fa-bolt"></i> Interested in Demo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer (Clean Minimal Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-bottom-inner text-center">
+      <p>&copy; 2026 VAPS Technosoft Pvt. Ltd. All rights reserved. 25+ Years of Educational Excellence.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Full-Resolution Image Inspection -->
+  <div class="image-modal-lightbox" id="image-lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close modal">&times;</button>
+      <div class="lightbox-header">
+        <h4 id="lightbox-title">Image Preview</h4>
+      </div>
+      <div class="lightbox-img-wrapper">
+        <img src="" alt="Full view" id="lightbox-img">
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Demo Booking Modal -->
+  <div class="modal-dialog-wrap" id="demo-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="demo-modal-backdrop"></div>
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <img src="images/vaps_25years_transparent.png" alt="VAPS 25 Years" class="modal-logo">
+          <div>
+            <h3>Interested in Demo</h3>
+            <p>Please enter your contact details to schedule your demo.</p>
+          </div>
+        </div>
+        <button class="modal-close" id="demo-modal-close">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="popup-demo-form" class="inquiry-form">
+          <div class="form-group">
+            <label for="pop-name">Contact Person Full Name *</label>
+            <input type="text" id="pop-name" required placeholder="Enter Contact Person Full Name">
+          </div>
+          <div class="form-group">
+            <label for="pop-phone">Contact Phone *</label>
+            <input type="tel" id="pop-phone" required placeholder="Enter Contact Phone Number">
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="pop-submit-btn">
+            <i class="fa-solid fa-paper-plane"></i> Submit Request
+          </button>
+        </form>
+        <div class="modal-success hidden" id="modal-success-state">
+          <i class="fa-solid fa-circle-check text-emerald"></i>
+          <h4>Demo Request Confirmed!</h4>
+          <p>Our solutions team will contact your office shortly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript -->
+  <script src="app.js?v=22"></script>
+</body>
+
+</html>
