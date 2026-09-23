@@ -548,16 +548,29 @@ function initDemoModal() {
     }
   });
 
-  // Quick Brochure button scroll/trigger
-  const viewBrochureBtn = document.getElementById('view-brochure-btn');
-  if (viewBrochureBtn) {
-    viewBrochureBtn.addEventListener('click', () => {
+  // Quick Brochure button & Nav link scroll/trigger
+  document.querySelectorAll('a[href="#brochure"], #view-brochure-btn').forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const homeView = document.getElementById('view-home');
+      if (homeView && !homeView.classList.contains('active')) {
+        document.querySelectorAll('.app-page-view').forEach(v => v.classList.remove('active'));
+        homeView.classList.add('active');
+        document.querySelectorAll('.page-tab-link').forEach(l => {
+          if (l.getAttribute('data-page') === 'home' || l.getAttribute('href') === '#home') l.classList.add('active');
+          else l.classList.remove('active');
+        });
+      }
       const target = document.getElementById('brochure');
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }, 50);
       }
+      const drawer = document.getElementById('mobile-drawer');
+      if (drawer) drawer.classList.remove('open');
     });
-  }
+  });
 }
 
 /* 8. Forms & Inquiry Validation */
