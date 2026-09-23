@@ -4420,7 +4420,9 @@ h6 {
   gap: 24px;
   align-items: center;
   scroll-behavior: smooth;
-  background: #060a14;
+  background: rgba(10, 18, 42, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 /* Custom Sleek Scrollbar */
@@ -4429,7 +4431,7 @@ h6 {
 }
 
 .brochure-scroll-container::-webkit-scrollbar-track {
-  background: rgba(7, 11, 22, 0.9);
+  background: rgba(7, 12, 28, 0.9);
   border-radius: 8px;
 }
 
@@ -4447,11 +4449,11 @@ h6 {
   width: 100%;
   max-width: 800px;
   min-height: 450px;
-  background: #070b16;
+  background: rgba(14, 25, 54, 0.85);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.2);
   transition: transform 0.2s ease, border-color 0.2s ease;
   cursor: pointer;
   display: flex;
