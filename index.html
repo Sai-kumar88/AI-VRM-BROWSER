@@ -3,11 +3,14 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>VAPS AI Digital Campus | Transforming Education</title>
   <meta name="description"
-    content="VAPS AI Digital Campus Transforming Education. Empowering Generations Through AI, Technology & Knowledge. 25+ Years, 6000+ Institutions.">
-  <meta property="og:title" content="VAPS AI Digital Campus - Home">
+    content="VAPS AI Digital Campus Transforming Education. Empowering Generations Through AI, Technology & Knowledge. 25+ Years, 6,000+ Institutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VAPS AI Digital Campus - Intelligent Education ERP">
+  <meta property="og:description"
+    content="All-in-one AI-VRM Digital Campus ERP for Admissions, Fees, Exams, Biometrics, Transport GPS & Smart Classrooms. Trusted by 6,000+ institutions.">
   <meta property="og:image" content="images/vaps_25years.png">
 
   <!-- Favicon -->
@@ -24,7 +27,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=22">
+  <link rel="stylesheet" href="style.css?v=43">
 </head>
 
 <body>
@@ -56,7 +59,7 @@
       </nav>
 
       <div class="header-actions">
-        <button class="btn btn-header-demo" id="open-demo-modal-btn">
+        <button class="btn btn-header-demo" id="open-demo-modal-btn" aria-label="Book a demo">
           <i class="fa-solid fa-calendar-check"></i>
           <span>Book a Demo</span>
           <i class="fa-solid fa-arrow-right btn-arrow"></i>
@@ -79,14 +82,14 @@
     </div>
     <ul class="drawer-nav">
       <li><a href="#home" class="drawer-link page-tab-link active" data-page="home">Home</a></li>
-      <li><a href="#elite" class="drawer-link page-tab-link" data-page="elite">elite package</a></li>
-      <li><a href="#delite" class="drawer-link page-tab-link" data-page="delite">delite package</a></li>
+      <li><a href="#elite" class="drawer-link page-tab-link" data-page="elite">Elite Package</a></li>
+      <li><a href="#delite" class="drawer-link page-tab-link" data-page="delite">Delite Package</a></li>
       <li><a href="#brochure" class="drawer-link brochure-nav-link">AIVRM Brochure</a></li>
-      <li><a href="#exam" class="drawer-link page-tab-link" data-page="exam">EXAM MODULE</a></li>
-      <li><a href="#fees" class="drawer-link page-tab-link" data-page="fees">FEES MANAGEMENT</a></li>
-      <li><a href="#library" class="drawer-link page-tab-link" data-page="library">LIBRARY</a></li>
-      <li><a href="#inventory" class="drawer-link page-tab-link" data-page="inventory">INVENTORY</a></li>
-      <li><a href="#hrms" class="drawer-link page-tab-link" data-page="hrms">HRMS & PAYROLL</a></li>
+      <li><a href="#exam" class="drawer-link page-tab-link" data-page="exam">Exam Module</a></li>
+      <li><a href="#fees" class="drawer-link page-tab-link" data-page="fees">Fees Management</a></li>
+      <li><a href="#library" class="drawer-link page-tab-link" data-page="library">Library</a></li>
+      <li><a href="#inventory" class="drawer-link page-tab-link" data-page="inventory">Inventory</a></li>
+      <li><a href="#hrms" class="drawer-link page-tab-link" data-page="hrms">HRMS &amp; Payroll</a></li>
     </ul>
     <div class="drawer-footer">
       <a href="images/AIVRM 12.11.2025 1 (1).pdf" download class="btn btn-outline btn-block"
@@ -116,36 +119,73 @@
         <div class="hero-glow-sphere sphere-2"></div>
         <div class="hero-glow-sphere sphere-3"></div>
 
-        <div class="animated-poster-wrapper video-poster-wrapper">
-          <!-- Animated Video Frame with Cyber Aura & Floating Levitation -->
-          <div class="animated-poster-stage" id="poster-tilt-stage">
-            <div class="animated-poster-frame video-frame" onclick="openDemoModal('Hero Video')"
-              title="Click to Request a Live Demo">
-              <!-- Animated Continuous Border Glow -->
-              <div class="poster-cyber-border"></div>
-
-              <!-- Shimmer light reflection sweep effect -->
-              <div class="poster-shimmer-sweep"></div>
-
-              <!-- Ambient particle sparkles -->
-              <div class="poster-particle p1"></div>
-              <div class="poster-particle p2"></div>
-              <div class="poster-particle p3"></div>
-              <div class="poster-particle p4"></div>
-
-              <!-- FIRST IMAGE VIDEO (Uploaded video showcase) -->
-              <video class="animated-first-video" id="hero-video-player" src="images/FIRST IMAGE VIDEO.mp4"
-                poster="images/FIRST IMAGE.png" autoplay loop muted playsinline preload="auto">
-                <source src="images/FIRST IMAGE VIDEO.mp4" type="video/mp4">
-                Your browser does not support HTML5 video.
-              </video>
+        <div class="container hero-showcase-container">
+          <div class="hero-intro-copy text-center">
+            <div class="hero-pill-badge">
+              <span class="live-dot-pulse"></span>
+              <span>25+ YEARS • 6,000+ INSTITUTIONS</span>
             </div>
+            <h1 class="hero-showcase-title">
+              <span class="animated-gradient-text">VAPS AI-VRM</span> Digital Campus
+            </h1>
+            <p class="hero-showcase-sub">
+              One intelligent platform for admissions, learning, fees, and campus operations.
+            </p>
+          </div>
 
-            <!-- Prominent Book a Demo Action Button -->
-            <div class="hero-video-actions text-center">
-              <button class="btn btn-primary btn-lg" onclick="openDemoModal('Hero Video CTA')" id="hero-demo-trigger">
-                <i class="fa-solid fa-calendar-check"></i> Book a Demo
-              </button>
+          <div class="animated-poster-wrapper video-poster-wrapper">
+            <!-- Animated Video Frame with Cyber Aura & Floating Levitation -->
+            <div class="animated-poster-stage" id="poster-tilt-stage">
+              <div class="animated-poster-frame video-frame" onclick="openDemoModal('Hero Video')"
+                title="Click to Request a Live Demo">
+                <!-- Animated Continuous Border Glow -->
+                <div class="poster-cyber-border"></div>
+
+                <!-- Shimmer light reflection sweep effect -->
+                <div class="poster-shimmer-sweep"></div>
+
+                <!-- Ambient particle sparkles -->
+                <div class="poster-particle p1"></div>
+                <div class="poster-particle p2"></div>
+                <div class="poster-particle p3"></div>
+                <div class="poster-particle p4"></div>
+
+                <!-- FIRST IMAGE VIDEO (Uploaded video showcase) -->
+                <video class="animated-first-video" id="hero-video-player" src="images/FIRST IMAGE VIDEO.mp4"
+                  poster="images/FIRST IMAGE.png" autoplay loop muted playsinline preload="metadata">
+                  <source src="images/FIRST IMAGE VIDEO.mp4" type="video/mp4">
+                  Your browser does not support HTML5 video.
+                </video>
+              </div>
+
+              <!-- Prominent Book a Demo Action Button -->
+              <div class="hero-video-actions text-center">
+                <button class="btn btn-primary btn-lg" onclick="openDemoModal('Hero Video CTA')" id="hero-demo-trigger">
+                  <i class="fa-solid fa-calendar-check"></i> Book a Demo
+                </button>
+                <a href="#solutions" class="btn btn-secondary btn-lg">
+                  <i class="fa-solid fa-layer-group"></i> Explore Modules
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-quick-metrics">
+            <div class="hqm-item">
+              <strong>25+ Years</strong>
+              <span>EdTech Leadership</span>
+            </div>
+            <div class="hqm-item">
+              <strong>6,000+</strong>
+              <span>Partner Campuses</span>
+            </div>
+            <div class="hqm-item">
+              <strong>1M+</strong>
+              <span>Students Empowered</span>
+            </div>
+            <div class="hqm-item">
+              <strong>BOOT &amp; SaaS</strong>
+              <span>Flexible Deployment</span>
             </div>
           </div>
         </div>
@@ -174,43 +214,51 @@
                 <div class="pure-slider-track" id="legacy-slider-track">
 
                   <div class="pure-slide active" data-index="0">
-                    <img src="images/legacy1.jpg" alt="Legacy Message 1 - Sri Ramakrishna Ashrama"
+                    <img src="images/legacy1.jpg"
+                      alt="Swami Muktidananda - Sri Ramakrishna Ashrama, Mysuru"
                       class="pure-slide-img" data-zoom="images/legacy1.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="1">
-                    <img src="images/legacy2.jpg" alt="Legacy Message 2 - Sri D. V. Sadananda Gowda"
+                    <img src="images/legacy2.jpg"
+                      alt="H. D. Kumaraswamy - Union Minister of Heavy Industries and Steel"
                       class="pure-slide-img" data-zoom="images/legacy2.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="2">
-                    <img src="images/legacy3.jpg" alt="Legacy Message 3 - Sri V. Somanna" class="pure-slide-img"
-                      data-zoom="images/legacy3.jpg">
+                    <img src="images/legacy3.jpg"
+                      alt="Thaawarchand Gehlot - Governor of Karnataka"
+                      class="pure-slide-img" data-zoom="images/legacy3.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="3">
-                    <img src="images/legacy4.jpg" alt="Legacy Message 4 - Prof. Dr. C. N. Manjunath"
+                    <img src="images/legacy4.jpg"
+                      alt="V. Somanna - Union Minister of State for Railways and Jal Shakti"
                       class="pure-slide-img" data-zoom="images/legacy4.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="4">
-                    <img src="images/legacy5.jpg" alt="Legacy Message 5 - Justice B. S. Patil" class="pure-slide-img"
-                      data-zoom="images/legacy5.jpg">
+                    <img src="images/legacy5.jpg"
+                      alt="D. K. Shivakumar - Deputy Chief Minister of Karnataka"
+                      class="pure-slide-img" data-zoom="images/legacy5.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="5">
-                    <img src="images/legacy6.jpg" alt="Legacy Message 6" class="pure-slide-img"
-                      data-zoom="images/legacy6.jpg">
+                    <img src="images/legacy6.jpg"
+                      alt="Dr. G. Parameshwara - Home Minister, Government of Karnataka"
+                      class="pure-slide-img" data-zoom="images/legacy6.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="6">
-                    <img src="images/legacy7.jpg" alt="Legacy Message 7" class="pure-slide-img"
-                      data-zoom="images/legacy7.jpg">
+                    <img src="images/legacy7.jpg"
+                      alt="Prof. Dr. C. N. Manjunath - MP Lok Sabha and Padma Shri Awardee"
+                      class="pure-slide-img" data-zoom="images/legacy7.jpg">
                   </div>
 
                   <div class="pure-slide" data-index="7">
-                    <img src="images/legacy8.jpg" alt="Legacy Message 8" class="pure-slide-img"
-                      data-zoom="images/legacy8.jpg">
+                    <img src="images/legacy8.jpg"
+                      alt="H. D. Deve Gowda - Former Prime Minister of India"
+                      class="pure-slide-img" data-zoom="images/legacy8.jpg">
                   </div>
 
                 </div>
@@ -249,53 +297,147 @@
               finance, and communication into one seamless, digital ecosystem.</p>
           </div>
 
-          <div class="solutions-grid">
-            <div class="solution-card glass-card page-tab-link" data-page="exam">
-              <div class="sol-icon"><i class="fa-solid fa-file-pen"></i></div>
-              <h3>EXAM MODULE</h3>
-              <p>Automated timetable generation, hall tickets, continuous evaluations, OBE grading, and instantaneous
-                result processing.</p>
-              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
+          <div class="solutions-carousel" id="solutions-carousel" role="region" aria-roledescription="carousel"
+            aria-label="Explore solutions" tabindex="0">
+            <div class="solutions-carousel-viewport">
+              <div class="solutions-grid" id="solutions-carousel-track" aria-live="polite">
+                <div class="solution-card glass-card active" role="group" aria-roledescription="slide"
+                  aria-label="Admissions" aria-hidden="false">
+                  <div class="sol-icon"><i class="fa-solid fa-user-plus"></i></div>
+                  <h3>ADMISSIONS</h3>
+                  <p>Manage enquiries, applications, document collection, selection, and student onboarding in one
+                    streamlined admissions workflow.</p>
+                  <button class="btn btn-primary solution-action" type="button" data-demo-topic="Admissions">
+                    Explore Admissions <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
 
-            <div class="solution-card glass-card page-tab-link" data-page="fees">
-              <div class="sol-icon"><i class="fa-solid fa-credit-card"></i></div>
-              <h3>FEES MANAGEMENT</h3>
-              <p>Multi-channel payment gateways, automated receipts, bi-directional Tally integration, scholarship
-                tracking, and SMS defaulter alerts.</p>
-              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Pre-admissions" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                  <h3>PRE-ADMISSIONS</h3>
+                  <p>Capture prospective student enquiries, follow up with families, schedule visits, and track each
+                    applicant from first contact.</p>
+                  <button class="btn btn-primary solution-action" type="button" data-demo-topic="Pre-admissions">
+                    Explore Pre-admissions <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
 
-            <div class="solution-card glass-card page-tab-link" data-page="library">
-              <div class="sol-icon"><i class="fa-solid fa-book-bookmark"></i></div>
-              <h3>DIGITAL LIBRARY</h3>
-              <p>Barcode & RFID book issue, OPAC catalogue, e-book repository, automated overdue fines, and national
-                library sync.</p>
-              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="HRMS" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-users-gear"></i></div>
+                  <h3>HRMS</h3>
+                  <p>Manage staff records, attendance, leave, payroll, and faculty performance in one connected
+                    workspace.</p>
+                  <button class="btn btn-outline solution-action" type="button" data-demo-topic="HRMS">
+                    Explore HRMS <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
 
-            <div class="solution-card glass-card page-tab-link" data-page="inventory">
-              <div class="sol-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
-              <h3>INVENTORY & ASSETS</h3>
-              <p>Centralized procurement, purchase orders, vendor evaluation, stock audits, QR-code asset tagging, and
-                departmental distribution.</p>
-              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Fees" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-credit-card"></i></div>
+                  <h3>FEES</h3>
+                  <p>Coordinate fee schedules, online payments, receipts, outstanding balances, and finance reporting.</p>
+                  <button class="btn btn-outline solution-action" type="button" data-demo-topic="Fees">
+                    Explore Fees <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
 
-            <div class="solution-card glass-card page-tab-link" data-page="hrms">
-              <div class="sol-icon"><i class="fa-solid fa-users-gear"></i></div>
-              <h3>HRMS & PAYROLL</h3>
-              <p>Biometric attendance integration, leave management, automated payslips, PF/ESI deductions, and faculty
-                performance appraisals.</p>
-              <span class="sol-link">View Details <i class="fa-solid fa-arrow-right"></i></span>
-            </div>
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Exams" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-file-pen"></i></div>
+                  <h3>EXAM</h3>
+                  <p>Plan timetables, manage hall tickets and assessments, and publish results with a complete exam
+                    workflow.</p>
+                  <button class="btn btn-outline solution-action" type="button" data-demo-topic="Exams">
+                    Explore Exams <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
 
-            <div class="solution-card glass-card page-tab-link" data-page="elite">
-              <div class="sol-icon"><i class="fa-solid fa-crown"></i></div>
-              <h3>AI-VRM SUITE (BOOT / SAAS)</h3>
-              <p>Biometric multi-face attendance, mobile apps for parents and teachers, bus GPS fleet tracking, and
-                NAAC/NBA intelligence.</p>
-              <span class="sol-link">View Packages <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Inventory" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                  <h3>INVENTORY</h3>
+                  <p>Track purchasing, vendors, stock levels, asset records, and department-wise distribution.</p>
+                  <button class="btn btn-outline solution-action" type="button" data-demo-topic="Inventory">
+                    Explore Inventory <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Visitor management" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-address-card"></i></div>
+                  <h3>VISITOR MANAGEMENT</h3>
+                  <p>Register campus guests, record visit details, and support a more organized and secure reception
+                    process.</p>
+                  <button class="btn btn-primary solution-action" type="button" data-demo-topic="Visitor Management">
+                    Explore Visitor Management <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+
+                <div class="solution-card glass-card" role="group" aria-roledescription="slide"
+                  aria-label="Library" aria-hidden="true">
+                  <div class="sol-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                  <h3>LIBRARY</h3>
+                  <p>Handle book catalogues, barcode-based issue and return, e-books, and library circulation.</p>
+                  <button class="btn btn-outline solution-action" type="button" data-demo-topic="Library">
+                    Explore Library <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="solutions-carousel-controls">
+              <button class="solutions-carousel-arrow" type="button" id="solutions-previous"
+                aria-label="Previous module">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+              <div class="solutions-carousel-pagination" id="solutions-pagination"
+                aria-label="Choose a module"></div>
+              <span class="solutions-carousel-status" id="solutions-carousel-status" aria-live="polite"></span>
+              <button class="solutions-carousel-arrow" type="button" id="solutions-next"
+                aria-label="Next module">
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="ai-tools-section">
+            <div class="section-header text-center">
+              <h3 class="section-title">AI-Powered Tools</h3>
+              <p class="section-desc">Explore smart tools designed to support teaching, assessment, and campus teams.</p>
+            </div>
+            <div class="ai-tools-grid">
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-file-circle-plus" aria-hidden="true"></i></span>
+                <h4>AI Question Paper Generator</h4>
+                <p>Create structured question papers for faster exam preparation.</p>
+              </article>
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-note-sticky" aria-hidden="true"></i></span>
+                <h4>AI Note Maker</h4>
+                <p>Turn learning material into organized study notes.</p>
+              </article>
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                <h4>AI Performance Analysis</h4>
+                <p>Review academic performance and surface useful insights.</p>
+              </article>
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></span>
+                <h4>OMR Sheet Evaluator</h4>
+                <p>Evaluate objective answer sheets faster.</p>
+              </article>
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-file-circle-check" aria-hidden="true"></i></span>
+                <h4>Resume Checker</h4>
+                <p>Check resumes for clarity and key details.</p>
+              </article>
+              <article class="ai-tool-card">
+                <span class="ai-tool-icon"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>
+                <h4>Help Menu</h4>
+                <p>Find help for campus tools and workflows.</p>
+              </article>
             </div>
           </div>
         </div>
@@ -318,11 +460,12 @@
               </div>
               <div class="choice-badge">BOOT MODEL</div>
               <h3>VAPS Boot Elite Plus Package</h3>
+              <p>Complete turnkey digital campus with i-VRM ERP, smart card &amp; face-recognition biometrics, 21.1&quot; touch kiosk, digital signage, Azure cloud hosting, and optional on-site engineer.</p>
               <button class="btn btn-primary btn-block page-tab-link" data-page="elite">
-                Explore ELITE PACKAGE -&gt;
+                Explore Elite Package <i class="fa-solid fa-arrow-right"></i>
               </button>
-              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Elite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.85rem;" onclick="event.stopPropagation();">
-                <i class="fa-solid fa-file-pdf text-red"></i> VAPS_Digital_Campus_Elite_Package_Proposal.pdf
+              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Elite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.88rem;" onclick="event.stopPropagation();">
+                <i class="fa-solid fa-file-pdf text-red"></i> Download Elite Proposal (PDF)
               </a>
             </div>
 
@@ -333,11 +476,12 @@
               </div>
               <div class="choice-badge badge-cyan">SAAS MODEL</div>
               <h3>VAPS Delite Package</h3>
+              <p>Smart cloud SaaS solution for institutions with 600+ students: AI-powered report cards, parent communication apps, 10,000 SMS/yr, online fee payments, and managed cloud server.</p>
               <button class="btn btn-outline btn-block page-tab-link" data-page="delite">
-                Explore DELITE PACKAGE -&gt;
+                Explore Delite Package <i class="fa-solid fa-arrow-right"></i>
               </button>
-              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Delite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.85rem;" onclick="event.stopPropagation();">
-                <i class="fa-solid fa-file-pdf text-red"></i> VAPS_Digital_Campus_Delite_Package_Proposal.pdf
+              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf" download="VAPS_Digital_Campus_Delite_Package_Proposal.pdf" class="btn btn-outline btn-block" style="margin-top: 10px; font-size: 0.88rem;" onclick="event.stopPropagation();">
+                <i class="fa-solid fa-file-pdf text-red"></i> Download Delite Proposal (PDF)
               </a>
             </div>
           </div>
@@ -352,157 +496,64 @@
               <span>OFFICIAL DIGITAL BROCHURE</span>
             </div>
             <h2 class="section-title brochure-main-title">
-              VAPS AI-VRM Digital Campus Brochure
+              VAPS AI-VRM (AIVRM) Digital Campus Brochure
             </h2>
             <p class="section-desc">
-              Explore the complete official digital campus architecture, modules, and intelligent ERP innovations.
+              Browse all 24 pages of the official digital campus architecture, modules, and intelligent ERP innovations.
             </p>
           </div>
 
-          <div class="brochure-action-btns-center text-center"
-            style="display: flex; justify-content: center; gap: 14px; margin-bottom: 28px; flex-wrap: wrap;">
-            <a href="images/AIVRM 12.11.2025 1 (1).pdf" download="VAPS_AIVRM_Digital_Campus_Brochure.pdf"
-              class="btn btn-primary btn-lg" id="download-brochure-btn">
-              <i class="fa-solid fa-file-arrow-down"></i> Download AIVRM Brochure (PDF)
-            </a>
-            <a href="images/AIVRM 12.11.2025 1 (1).pdf" target="_blank" class="btn btn-secondary btn-lg">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Full PDF
-            </a>
-            <button class="btn btn-primary btn-lg" onclick="openDemoModal('AIVRM Brochure Section')">
-              <i class="fa-solid fa-bolt"></i> Request a Demo
-            </button>
+          <div class="aivrm-embedded-viewer">
+            <div class="embedded-viewer-heading">
+              <h3>Read the AIVRM Brochure</h3>
+              <a class="btn btn-primary brochure-download-btn"
+                href="images/AIVRM 12.11.2025 1 (1).pdf"
+                download="VAPS_AIVRM_Digital_Campus_Brochure.pdf">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download Brochure
+              </a>
+            </div>
+            <iframe class="aivrm-pdf-frame" title="Embedded VAPS AIVRM Digital Campus Brochure"
+              src="images/AIVRM 12.11.2025 1 (1).pdf#toolbar=1&amp;navpanes=0&amp;view=FitH"
+              loading="eager"></iframe>
+            <div class="mobile-brochure-pages" role="region" aria-label="Scrollable AIVRM brochure viewer" tabindex="0">
+              <div class="mobile-brochure-toolbar">
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                <span>Scroll here to read all 24 pages</span>
+              </div>
+              <img src="images/brochure_pages/page_01.jpg" alt="AIVRM brochure page 1 of 24" loading="eager" decoding="async" data-zoom="images/brochure_pages/page_01.jpg">
+              <img src="images/brochure_pages/page_02.jpg" alt="AIVRM brochure page 2 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_02.jpg">
+              <img src="images/brochure_pages/page_03.jpg" alt="AIVRM brochure page 3 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_03.jpg">
+              <img src="images/brochure_pages/page_04.jpg" alt="AIVRM brochure page 4 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_04.jpg">
+              <img src="images/brochure_pages/page_05.jpg" alt="AIVRM brochure page 5 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_05.jpg">
+              <img src="images/brochure_pages/page_06.jpg" alt="AIVRM brochure page 6 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_06.jpg">
+              <img src="images/brochure_pages/page_07.jpg" alt="AIVRM brochure page 7 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_07.jpg">
+              <img src="images/brochure_pages/page_08.jpg" alt="AIVRM brochure page 8 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_08.jpg">
+              <img src="images/brochure_pages/page_09.jpg" alt="AIVRM brochure page 9 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_09.jpg">
+              <img src="images/brochure_pages/page_10.jpg" alt="AIVRM brochure page 10 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_10.jpg">
+              <img src="images/brochure_pages/page_11.jpg" alt="AIVRM brochure page 11 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_11.jpg">
+              <img src="images/brochure_pages/page_12.jpg" alt="AIVRM brochure page 12 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_12.jpg">
+              <img src="images/brochure_pages/page_13.jpg" alt="AIVRM brochure page 13 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_13.jpg">
+              <img src="images/brochure_pages/page_14.jpg" alt="AIVRM brochure page 14 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_14.jpg">
+              <img src="images/brochure_pages/page_15.jpg" alt="AIVRM brochure page 15 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_15.jpg">
+              <img src="images/brochure_pages/page_16.jpg" alt="AIVRM brochure page 16 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_16.jpg">
+              <img src="images/brochure_pages/page_17.jpg" alt="AIVRM brochure page 17 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_17.jpg">
+              <img src="images/brochure_pages/page_18.jpg" alt="AIVRM brochure page 18 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_18.jpg">
+              <img src="images/brochure_pages/page_19.jpg" alt="AIVRM brochure page 19 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_19.jpg">
+              <img src="images/brochure_pages/page_20.jpg" alt="AIVRM brochure page 20 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_20.jpg">
+              <img src="images/brochure_pages/page_21.jpg" alt="AIVRM brochure page 21 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_21.jpg">
+              <img src="images/brochure_pages/page_22.jpg" alt="AIVRM brochure page 22 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_22.jpg">
+              <img src="images/brochure_pages/page_23.jpg" alt="AIVRM brochure page 23 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_23.jpg">
+              <img src="images/brochure_pages/page_24.jpg" alt="AIVRM brochure page 24 of 24" loading="lazy" decoding="async" data-zoom="images/brochure_pages/page_24.jpg">
+            </div>
+            <p class="embedded-viewer-hint">On phones, scroll inside the brochure viewer to read all 24 pages.</p>
           </div>
 
-          <!-- Scrollable PDF Document Viewer (Shows ALL 24 Pages on Scroll - Pure Images, Click to Lightbox) -->
-          <div class="brochure-viewer-wrapper glass-card">
-            <div class="brochure-viewer-bar">
-              <div class="viewer-bar-left">
-                <i class="fa-solid fa-book-open text-cyan"></i>
-                <span class="viewer-doc-title">VAPS AI-VRM Digital Campus Brochure (24 Pages)</span>
-              </div>
-              <div class="viewer-bar-right">
-                <a href="images/AIVRM 12.11.2025 1 (1).pdf" target="_blank" class="btn btn-sm btn-ghost"
-                  title="Open Full PDF">
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Full PDF
-                </a>
-              </div>
-            </div>
-
-            <!-- Scrollable container containing pure brochure pages -->
-            <div class="brochure-scroll-container" id="brochure-scroll-container">
-              <div class="brochure-page-item" data-page="1">
-                <img src="images/brochure_pages/page_01.jpg" alt="VAPS Brochure Page 1" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_01.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="2">
-                <img src="images/brochure_pages/page_02.jpg" alt="VAPS Brochure Page 2" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_02.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="3">
-                <img src="images/brochure_pages/page_03.jpg" alt="VAPS Brochure Page 3" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_03.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="4">
-                <img src="images/brochure_pages/page_04.jpg" alt="VAPS Brochure Page 4" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_04.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="5">
-                <img src="images/brochure_pages/page_05.jpg" alt="VAPS Brochure Page 5" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_05.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="6">
-                <img src="images/brochure_pages/page_06.jpg" alt="VAPS Brochure Page 6" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_06.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="7">
-                <img src="images/brochure_pages/page_07.jpg" alt="VAPS Brochure Page 7" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_07.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="8">
-                <img src="images/brochure_pages/page_08.jpg" alt="VAPS Brochure Page 8" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_08.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="9">
-                <img src="images/brochure_pages/page_09.jpg" alt="VAPS Brochure Page 9" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_09.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="10">
-                <img src="images/brochure_pages/page_10.jpg" alt="VAPS Brochure Page 10" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_10.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="11">
-                <img src="images/brochure_pages/page_11.jpg" alt="VAPS Brochure Page 11" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_11.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="12">
-                <img src="images/brochure_pages/page_12.jpg" alt="VAPS Brochure Page 12" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_12.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="13">
-                <img src="images/brochure_pages/page_13.jpg" alt="VAPS Brochure Page 13" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_13.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="14">
-                <img src="images/brochure_pages/page_14.jpg" alt="VAPS Brochure Page 14" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_14.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="15">
-                <img src="images/brochure_pages/page_15.jpg" alt="VAPS Brochure Page 15" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_15.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="16">
-                <img src="images/brochure_pages/page_16.jpg" alt="VAPS Brochure Page 16" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_16.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="17">
-                <img src="images/brochure_pages/page_17.jpg" alt="VAPS Brochure Page 17" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_17.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="18">
-                <img src="images/brochure_pages/page_18.jpg" alt="VAPS Brochure Page 18" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_18.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="19">
-                <img src="images/brochure_pages/page_19.jpg" alt="VAPS Brochure Page 19" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_19.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="20">
-                <img src="images/brochure_pages/page_20.jpg" alt="VAPS Brochure Page 20" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_20.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="21">
-                <img src="images/brochure_pages/page_21.jpg" alt="VAPS Brochure Page 21" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_21.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="22">
-                <img src="images/brochure_pages/page_22.jpg" alt="VAPS Brochure Page 22" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_22.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="23">
-                <img src="images/brochure_pages/page_23.jpg" alt="VAPS Brochure Page 23" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_23.jpg', 'VAPS Official Brochure')">
-              </div>
-              <div class="brochure-page-item" data-page="24">
-                <img src="images/brochure_pages/page_24.jpg" alt="VAPS Brochure Page 24" class="brochure-page-img"
-                  onclick="openLightbox('images/brochure_pages/page_24.jpg', 'VAPS Official Brochure')">
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
-      <!-- Trusted by Leading Institutions (Full Images from Folder) -->
+      <!-- Institutional Images -->
       <section class="trust-showcase-section section-padding" id="trusted">
         <div class="container">
-          <div class="section-header text-center">
-            <div class="intro-headline-badge">
-              <span>DRIVING DIGITAL TRANSFORMATION, DELIVERING EXCELLENCE</span>
-            </div>
-            <h2 class="section-title">Trusted by Leading Institutions</h2>
-            <p class="section-desc">Over 6,000 institutions across India trust VAPS for enterprise reliability, speed,
-              and continuous support.</p>
-          </div>
-
           <!-- Pure Image Carousel: Side-by-Side Images & Arrow Buttons (Slide-by-Slide, NO COUNT) -->
           <div class="pure-image-carousel-wrapper trust-carousel-wrapper">
             <div class="pure-carousel-stage">
@@ -517,21 +568,27 @@
                 <div class="pure-slider-track" id="trust-slider-track">
 
                   <div class="pure-slide trust-slide active" data-index="0">
-                    <img src="images/vaps_trust1.jpg"
+                    <img src="images/VAPS%20TRUST%201.png"
                       alt="Trusted by Leading Institutions - Hutchings, St. James, St. Thomas, TMAES"
-                      class="pure-slide-img" data-zoom="images/vaps_trust1.jpg">
+                      class="pure-slide-img" data-zoom="images/VAPS TRUST 1.png">
                   </div>
 
                   <div class="pure-slide trust-slide" data-index="1">
-                    <img src="images/vaps_trust2.png"
+                    <img src="images/VAPS%20TRUST%202.png"
                       alt="Trusted by Leading Institutions - Janaseva Vidyakendra, Jesus Sacred Heart, Prashanthi Balamandira, Viswesaraiah"
-                      class="pure-slide-img" data-zoom="images/vaps_trust2.png">
+                      class="pure-slide-img" data-zoom="images/VAPS TRUST 2.png">
                   </div>
 
                   <div class="pure-slide trust-slide" data-index="2">
-                    <img src="images/vaps_trust3.png"
-                      alt="Trusted by Leading Institutions - Tagore Memorial, Nagarjuna Pre-University, Nagarjuna Degree College"
-                      class="pure-slide-img" data-zoom="images/vaps_trust3.png">
+                    <img src="images/VAPS%20TRUST%203.png"
+                      alt="Trusted by Leading Institutions - Baldwin Boys' High School"
+                      class="pure-slide-img" data-zoom="images/VAPS TRUST 3.png">
+                  </div>
+
+                  <div class="pure-slide trust-slide" data-index="3">
+                    <img src="images/VAPS%20TRUST%204.png"
+                      alt="Trusted by Leading Institutions - Baldwin Co-Education Extension High School"
+                      class="pure-slide-img" data-zoom="images/VAPS TRUST 4.png">
                   </div>
 
                 </div>
@@ -550,18 +607,10 @@
                 <button class="carousel-dot active" data-index="0" aria-label="Slide 1"></button>
                 <button class="carousel-dot" data-index="1" aria-label="Slide 2"></button>
                 <button class="carousel-dot" data-index="2" aria-label="Slide 3"></button>
+                <button class="carousel-dot" data-index="3" aria-label="Slide 4"></button>
               </div>
             </div>
 
-            <div class="pkg-poster-actions" style="margin-top: 24px;">
-              <button class="btn btn-outline btn-lg"
-                onclick="openLightbox(document.querySelector('.trust-slide.active img')?.src || 'images/vaps_trust1.jpg', 'Trusted by Leading Institutions')">
-                <i class="fa-solid fa-magnifying-glass-plus"></i> View Current Poster High-Res
-              </button>
-              <button class="btn btn-primary btn-lg" onclick="openDemoModal()">
-                <i class="fa-solid fa-bolt"></i> Interested in Demo
-              </button>
-            </div>
           </div>
         </div>
       </section>
@@ -597,36 +646,71 @@
                   <div class="pure-slide elite-slide active" data-index="0">
                     <img src="images/elite_1.png" alt="VAPS Elite - Intelligent ERP Built for Modern Education"
                       class="pure-slide-img" data-zoom="images/elite_1.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Core Platform</span>
+                      <h4>Intelligent Campus ERP &amp; Mobile Apps</h4>
+                      <p>Unified Admissions, Fees, Attendance, Exams, HRMS, Library, Transport &amp; Hostel with Android/iOS apps.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="1">
                     <img src="images/elite_2.png" alt="VAPS Elite - AI Smart Board" class="pure-slide-img"
                       data-zoom="images/elite_2.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Smart Classroom</span>
+                      <h4>AI Smart Board Interactive Display</h4>
+                      <p>4K Ultra HD multi-touch classroom board with AI teaching tools, wireless screen sharing, and cloud sync.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="2">
                     <img src="images/elite_3.png" alt="VAPS Elite - Kiosk Smart Interaction" class="pure-slide-img"
                       data-zoom="images/elite_3.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Campus Self-Service</span>
+                      <h4>21.1&quot; Touch Screen Information Kiosk</h4>
+                      <p>24/7 campus self-service terminal with smart card reader and thermal receipt printer for fees, notices &amp; exams.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="3">
                     <img src="images/elite_4.png" alt="VAPS Elite - GPS Transport Fleet Tracking" class="pure-slide-img"
                       data-zoom="images/elite_4.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Student Safety</span>
+                      <h4>Live GPS Bus Tracking &amp; Route Alerts</h4>
+                      <p>Real-time school bus location, geo-fencing alerts, speed monitoring, ETA updates, and SOS panic alerts.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="4">
                     <img src="images/elite_5.png" alt="VAPS Elite - AI Camera Intelligent Surveillance"
                       class="pure-slide-img" data-zoom="images/elite_5.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Campus Security</span>
+                      <h4>AI Camera &amp; Face Recognition Surveillance</h4>
+                      <p>24/7 HD campus monitoring with automated video analytics, biometric access control, and instant incident alerts.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="5">
                     <img src="images/elite_6.png" alt="VAPS Elite - Digital Signage Communication"
                       class="pure-slide-img" data-zoom="images/elite_6.png">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Campus Broadcast</span>
+                      <h4>Vertical Digital Signage Display</h4>
+                      <p>Centralized content management for campus announcements, admission updates, events, and achievement highlights.</p>
+                    </div>
                   </div>
 
                   <div class="pure-slide elite-slide" data-index="6">
                     <img src="images/vaps_elite_package.jpg" alt="VAPS Elite Package Full Specifications Poster"
                       class="pure-slide-img" data-zoom="images/vaps_elite_package.jpg">
+                    <div class="slide-caption-bar">
+                      <span class="caption-badge">Full Specification Sheet</span>
+                      <h4>VAPS Boot Elite Plus — Complete Scope &amp; Terms</h4>
+                      <p>Includes i-VRM software, Azure cloud hosting, SSL &amp; firewall, 20,000 SMS/year, hardware warranty &amp; SLA.</p>
+                    </div>
                   </div>
 
                 </div>
@@ -652,32 +736,22 @@
               </div>
             </div>
 
-            <div class="pkg-poster-actions" style="margin-top: 24px;">
-              <button class="btn btn-primary btn-lg"
-                onclick="openLightbox('images/vaps_elite_package.jpg', 'VAPS Boot Elite Plus Package Specifications')">
-                <i class="fa-solid fa-magnifying-glass-plus"></i> View Package Specifications
-              </button>
-              <button class="btn btn-outline btn-lg" onclick="openDemoModal('VAPS Boot Elite Plus Package')">
-                <i class="fa-solid fa-file-signature"></i> Inquire for Elite Package
-              </button>
-            </div>
           </div>
 
-          <!-- Downside: Elite Package PDF -->
+          <!-- Downside: Elite Package Proposal Viewer -->
           <div class="package-pdf-downside" style="margin-top: 36px;">
-            <div style="display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; flex-wrap: wrap;">
-              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf"
-                download="VAPS_Digital_Campus_Elite_Package_Proposal.pdf" class="btn btn-primary btn-lg">
-                <i class="fa-solid fa-file-pdf"></i> Download VAPS_Digital_Campus_Elite_Package_Proposal.pdf
-              </a>
-              <a href="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf" target="_blank"
-                class="btn btn-secondary btn-lg">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
-              </a>
-            </div>
-            <div class="pdf-frame-wrapper" style="height: 85vh; min-height: 720px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.15); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
-              <iframe src="images/VAPS_Digital_Campus_Elite_Package_Proposal.pdf#toolbar=1"
-                class="pdf-interactive-frame" style="width: 100%; height: 100%; border: none; display: block;" title="VAPS Elite Package Proposal PDF" loading="lazy"></iframe>
+            <div class="brochure-viewer-wrapper glass-card">
+              <div class="brochure-scroll-container">
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_1.png" alt="Elite Proposal Page 1" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_1.png', 'Elite Proposal - Page 1 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_2.png" alt="Elite Proposal Page 2" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_2.png', 'Elite Proposal - Page 2 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_3.png" alt="Elite Proposal Page 3" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_3.png', 'Elite Proposal - Page 3 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_4.png" alt="Elite Proposal Page 4" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_4.png', 'Elite Proposal - Page 4 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_5.png" alt="Elite Proposal Page 5" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_5.png', 'Elite Proposal - Page 5 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_6.png" alt="Elite Proposal Page 6" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_6.png', 'Elite Proposal - Page 6 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_7.png" alt="Elite Proposal Page 7" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_7.png', 'Elite Proposal - Page 7 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_8.png" alt="Elite Proposal Page 8" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_8.png', 'Elite Proposal - Page 8 of 9')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/elite/page_9.png" alt="Elite Proposal Page 9" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/elite/page_9.png', 'Elite Proposal - Page 9 of 9')"></div>
+              </div>
             </div>
           </div>
 
@@ -711,33 +785,24 @@
               <img src="images/vaps_delite_package.jpg" alt="VAPS Delite Package Specifications"
                 class="pkg-poster-full-img" data-zoom="images/vaps_delite_package.jpg"
                 onclick="openLightbox('images/vaps_delite_package.jpg', 'VAPS Delite Package Specifications')">
-              <div class="pkg-poster-actions">
-                <button class="btn btn-primary btn-lg"
-                  onclick="openLightbox('images/vaps_delite_package.jpg', 'VAPS Delite Package Specifications')">
-                  <i class="fa-solid fa-magnifying-glass-plus"></i> View Full-Size Poster
-                </button>
-                <button class="btn btn-outline btn-lg" onclick="openDemoModal('VAPS Delite Package')">
-                  <i class="fa-solid fa-file-signature"></i> Inquire for Delite Package
-                </button>
-              </div>
             </div>
           </div>
 
-          <!-- Downside: Delite Package PDF -->
+          <!-- Downside: Delite Package Proposal Viewer -->
           <div class="package-pdf-downside" style="margin-top: 36px;">
-            <div style="display: flex; justify-content: center; gap: 14px; margin-bottom: 20px; flex-wrap: wrap;">
-              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf"
-                download="VAPS_Digital_Campus_Delite_Package_Proposal.pdf" class="btn btn-primary btn-lg">
-                <i class="fa-solid fa-file-pdf"></i> Download VAPS_Digital_Campus_Delite_Package_Proposal.pdf
-              </a>
-              <a href="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf" target="_blank"
-                class="btn btn-secondary btn-lg">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
-              </a>
-            </div>
-            <div class="pdf-frame-wrapper" style="height: 85vh; min-height: 720px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(0, 210, 255, 0.25); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);">
-              <iframe src="images/VAPS_Digital_Campus_Delite_Package_Proposal.pdf#toolbar=1"
-                class="pdf-interactive-frame" style="width: 100%; height: 100%; border: none; display: block;" title="VAPS Delite Package Proposal PDF" loading="lazy"></iframe>
+            <div class="brochure-viewer-wrapper glass-card">
+              <div class="brochure-scroll-container">
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_1.png" alt="Delite Proposal Page 1" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_1.png', 'Delite Proposal - Page 1 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_2.png" alt="Delite Proposal Page 2" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_2.png', 'Delite Proposal - Page 2 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_3.png" alt="Delite Proposal Page 3" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_3.png', 'Delite Proposal - Page 3 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_4.png" alt="Delite Proposal Page 4" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_4.png', 'Delite Proposal - Page 4 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_5.png" alt="Delite Proposal Page 5" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_5.png', 'Delite Proposal - Page 5 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_6.png" alt="Delite Proposal Page 6" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_6.png', 'Delite Proposal - Page 6 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_7.png" alt="Delite Proposal Page 7" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_7.png', 'Delite Proposal - Page 7 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_8.png" alt="Delite Proposal Page 8" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_8.png', 'Delite Proposal - Page 8 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_9.png" alt="Delite Proposal Page 9" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_9.png', 'Delite Proposal - Page 9 of 10')"></div>
+                <div class="brochure-page-item"><img src="images/proposals/delite/page_10.png" alt="Delite Proposal Page 10" class="brochure-page-img" loading="lazy" onclick="openLightbox('images/proposals/delite/page_10.png', 'Delite Proposal - Page 10 of 10')"></div>
+              </div>
             </div>
           </div>
 
@@ -1020,14 +1085,14 @@
                   <i class="fa-solid fa-phone text-cyan"></i>
                   <div>
                     <strong>Direct Telephones:</strong>
-                    <span>+91 80 2315 0000 / +91 80 2319 0000</span>
+                    <span><a href="tel:+918023150000" class="contact-inline-link">+91 80 2315 0000</a> / <a href="tel:+918023190000" class="contact-inline-link">+91 80 2319 0000</a></span>
                   </div>
                 </li>
                 <li>
                   <i class="fa-solid fa-envelope text-cyan"></i>
                   <div>
                     <strong>Email:</strong>
-                    <span>info@vapstechnosoft.com / sales@vapstechnosoft.com</span>
+                    <span><a href="mailto:info@vapstechnosoft.com" class="contact-inline-link">info@vapstechnosoft.com</a> / <a href="mailto:sales@vapstechnosoft.com" class="contact-inline-link">sales@vapstechnosoft.com</a></span>
                   </div>
                 </li>
               </ul>
@@ -1058,6 +1123,11 @@
       <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close modal">&times;</button>
       <div class="lightbox-header">
         <h4 id="lightbox-title">Image Preview</h4>
+        <div class="lightbox-zoom-controls" aria-label="Image zoom controls">
+          <button type="button" id="lightbox-zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="lightbox-zoom-reset" aria-label="Reset image zoom">100%</button>
+          <button type="button" id="lightbox-zoom-in" aria-label="Zoom in">+</button>
+        </div>
       </div>
       <div class="lightbox-img-wrapper">
         <img src="" alt="Full view" id="lightbox-img">
@@ -1082,6 +1152,7 @@
 
       <div class="modal-body">
         <form id="popup-demo-form" class="inquiry-form">
+          <input type="hidden" id="pop-topic" name="topic" value="">
           <div class="form-group">
             <label for="pop-name">Contact Person Full Name *</label>
             <input type="text" id="pop-name" required placeholder="Enter Contact Person Full Name">
@@ -1107,7 +1178,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- JavaScript -->
-  <script src="app.js?v=22"></script>
+  <script src="app.js?v=29"></script>
 </body>
 
 </html>

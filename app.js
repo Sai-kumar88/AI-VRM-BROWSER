@@ -5,6 +5,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initAnimatedHero();
+  initErpDashboardStream();
   initPersonaTabs();
   initPageTabs();
   initHeaderScroll();
@@ -12,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initSmoothScroll();
   initStatsCounter();
   initModuleFiltering();
+  initSolutionsCarousel();
   initLegacyCarousel();
   initEliteCarousel();
   initTrustCarousel();
@@ -20,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initForms();
 });
 
-/* 0. Animated First Page Hero Poster 3D Tilt */
+/* 0. Animated First Page Hero Poster 3D Tilt & Video Autoplay */
 function initAnimatedHero() {
   const stage = document.getElementById('poster-tilt-stage');
   const section = document.getElementById('hero-animated');
@@ -31,12 +33,14 @@ function initAnimatedHero() {
     const playPromise = heroVideo.play();
     if (playPromise !== undefined) {
       playPromise.catch(() => {
-        // Autoplay policy handled
+        // Autoplay policy handled; poster remains visible
       });
     }
   }
 
-  if (!stage || !section) return;
+  // Only apply mouse 3D tilt on fine-pointer desktop devices
+  const supportsHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (!stage || !section || !supportsHover) return;
 
   section.addEventListener('mousemove', (e) => {
     const rect = stage.getBoundingClientRect();
@@ -236,14 +240,74 @@ function initModuleFiltering() {
   });
 }
 
+function initSolutionsCarousel() {
+  const carousel = document.getElementById('solutions-carousel');
+  const track = document.getElementById('solutions-carousel-track');
+  const slides = track ? Array.from(track.querySelectorAll('.solution-card')) : [];
+  const pagination = document.getElementById('solutions-pagination');
+  const status = document.getElementById('solutions-carousel-status');
+  const previousButton = document.getElementById('solutions-previous');
+  const nextButton = document.getElementById('solutions-next');
+
+  if (!carousel || !track || !pagination || !status || slides.length === 0) return;
+
+  let currentIndex = 0;
+  const dots = slides.map((slide, index) => {
+    const dot = document.createElement('button');
+    const title = slide.getAttribute('aria-label') || `Module ${index + 1}`;
+    dot.type = 'button';
+    dot.className = 'solutions-carousel-dot';
+    dot.setAttribute('aria-label', `Show ${title}`);
+    dot.addEventListener('click', () => showSlide(index));
+    pagination.appendChild(dot);
+    return dot;
+  });
+
+  function showSlide(index) {
+    currentIndex = (index + slides.length) % slides.length;
+    slides.forEach((slide, slideIndex) => {
+      const active = slideIndex === currentIndex;
+      slide.classList.toggle('active', active);
+      slide.setAttribute('aria-hidden', String(!active));
+      dots[slideIndex].classList.toggle('active', active);
+      dots[slideIndex].setAttribute('aria-current', active ? 'true' : 'false');
+    });
+    status.textContent = `${currentIndex + 1} / ${slides.length}`;
+  }
+
+  if (previousButton) previousButton.addEventListener('click', () => showSlide(currentIndex - 1));
+  if (nextButton) nextButton.addEventListener('click', () => showSlide(currentIndex + 1));
+
+  carousel.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      showSlide(currentIndex - 1);
+    } else if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      showSlide(currentIndex + 1);
+    }
+  });
+
+  let touchStartX = 0;
+  carousel.addEventListener('touchstart', (event) => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+  carousel.addEventListener('touchend', (event) => {
+    const distance = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(distance) >= 48) showSlide(currentIndex + (distance < 0 ? 1 : -1));
+  }, { passive: true });
+
+  showSlide(0);
+}
+
 /* 6. Legacy Institutions & Patrons Pure Image Carousel */
 function initLegacyCarousel() {
   const track = document.getElementById('legacy-slider-track');
-  const slides = document.querySelectorAll('.pure-slide, .legacy-slide');
+  const slides = document.querySelectorAll('#legacy-slider-track .pure-slide');
   const prevBtn = document.getElementById('legacy-prev-btn');
   const nextBtn = document.getElementById('legacy-next-btn');
   const autoplayBtn = document.getElementById('legacy-autoplay-btn');
-  const dots = document.querySelectorAll('#legacy-dots-wrap .carousel-dot, .carousel-dot');
+  const dots = document.querySelectorAll('#legacy-dots-wrap .carousel-dot');
   const currentNum = document.getElementById('legacy-current-num');
   const totalNum = document.getElementById('legacy-total-num');
   const viewport = document.getElementById('legacy-slider-viewport');
@@ -428,23 +492,99 @@ function initLightboxModal() {
   const lightboxTitle = document.getElementById('lightbox-title');
   const closeBtn = document.getElementById('lightbox-close-btn');
   const backdrop = document.getElementById('lightbox-backdrop');
+  const imageWrapper = lightbox ? lightbox.querySelector('.lightbox-img-wrapper') : null;
+  const zoomInButton = document.getElementById('lightbox-zoom-in');
+  const zoomOutButton = document.getElementById('lightbox-zoom-out');
+  const zoomResetButton = document.getElementById('lightbox-zoom-reset');
 
   if (!lightbox || !lightboxImg) return;
 
+  let zoomLevel = 1;
+  let pinchStartDistance = 0;
+  let pinchStartZoom = 1;
+  let touchStartX = 0;
+  let touchStartY = 0;
+  let scrollStartLeft = 0;
+  let scrollStartTop = 0;
+  const updateZoom = (nextZoom) => {
+    zoomLevel = Math.min(4, Math.max(1, nextZoom));
+    if (imageWrapper && lightboxImg.naturalWidth && lightboxImg.naturalHeight) {
+      const availableWidth = Math.max(1, imageWrapper.clientWidth - 16);
+      const availableHeight = Math.max(1, window.innerHeight * 0.84 - 64);
+      const fitScale = Math.min(
+        1,
+        availableWidth / lightboxImg.naturalWidth,
+        availableHeight / lightboxImg.naturalHeight
+      );
+      lightboxImg.style.width = `${lightboxImg.naturalWidth * fitScale * zoomLevel}px`;
+      lightboxImg.style.height = `${lightboxImg.naturalHeight * fitScale * zoomLevel}px`;
+    }
+    lightboxImg.classList.toggle('zoomed', zoomLevel > 1);
+    if (zoomResetButton) zoomResetButton.textContent = `${Math.round(zoomLevel * 100)}%`;
+  };
+
   window.openLightbox = (src, title) => {
+    updateZoom(1);
+    lightboxImg.onload = () => updateZoom(zoomLevel);
     lightboxImg.src = src;
     if (lightboxTitle) lightboxTitle.textContent = title || 'Image Preview';
     lightbox.classList.add('active');
+    lightbox.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
   };
 
   window.closeLightbox = () => {
     lightbox.classList.remove('active');
+    lightbox.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
     setTimeout(() => { lightboxImg.src = ''; }, 200);
   };
   const closeLightbox = window.closeLightbox;
   const openLightbox = window.openLightbox;
+
+  if (zoomInButton) zoomInButton.addEventListener('click', () => updateZoom(zoomLevel + 0.5));
+  if (zoomOutButton) zoomOutButton.addEventListener('click', () => updateZoom(zoomLevel - 0.5));
+  if (zoomResetButton) zoomResetButton.addEventListener('click', () => updateZoom(1));
+  lightboxImg.addEventListener('click', () => {
+    if (window.matchMedia('(pointer: coarse)').matches) return;
+    updateZoom(zoomLevel > 1 ? 1 : 2);
+  });
+
+  if (imageWrapper) {
+    imageWrapper.addEventListener('touchstart', (event) => {
+      if (event.touches.length === 2) {
+        pinchStartDistance = Math.hypot(
+          event.touches[0].clientX - event.touches[1].clientX,
+          event.touches[0].clientY - event.touches[1].clientY
+        );
+        pinchStartZoom = zoomLevel;
+      } else if (event.touches.length === 1 && zoomLevel > 1) {
+        touchStartX = event.touches[0].clientX;
+        touchStartY = event.touches[0].clientY;
+        scrollStartLeft = imageWrapper.scrollLeft;
+        scrollStartTop = imageWrapper.scrollTop;
+      }
+    }, { passive: true });
+
+    imageWrapper.addEventListener('touchmove', (event) => {
+      if (event.touches.length === 2 && pinchStartDistance) {
+        event.preventDefault();
+        const currentDistance = Math.hypot(
+          event.touches[0].clientX - event.touches[1].clientX,
+          event.touches[0].clientY - event.touches[1].clientY
+        );
+        updateZoom(pinchStartZoom * currentDistance / pinchStartDistance);
+      } else if (event.touches.length === 1 && zoomLevel > 1) {
+        event.preventDefault();
+        imageWrapper.scrollLeft = scrollStartLeft + touchStartX - event.touches[0].clientX;
+        imageWrapper.scrollTop = scrollStartTop + touchStartY - event.touches[0].clientY;
+      }
+    }, { passive: false });
+
+    imageWrapper.addEventListener('touchend', (event) => {
+      if (event.touches.length < 2) pinchStartDistance = 0;
+    }, { passive: true });
+  }
 
   // Attach to poster buttons
   document.querySelectorAll('.view-poster-btn').forEach(btn => {
@@ -496,9 +636,20 @@ function initDemoModal() {
 
   if (!modal) return;
 
-  window.openDemoModal = (preselectedPackage) => {
+  const demoTitle = modal.querySelector('.modal-title-group h3');
+  const demoDescription = modal.querySelector('.modal-title-group p');
+  const topicInput = document.getElementById('pop-topic');
+
+  window.openDemoModal = (preselectedPackage, topic) => {
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
+    if (topicInput) topicInput.value = topic || '';
+    if (demoTitle) demoTitle.textContent = topic ? `Explore ${topic}` : 'Interested in Demo';
+    if (demoDescription) {
+      demoDescription.textContent = topic
+        ? `Leave your contact details to learn more about ${topic}.`
+        : 'Please enter your contact details to schedule your demo.';
+    }
 
     if (preselectedPackage) {
       const focusSelect = document.getElementById('pop-focus');
@@ -539,6 +690,14 @@ function initDemoModal() {
     });
   });
 
+  document.querySelectorAll('[data-demo-topic]').forEach(btn => {
+    btn.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      openDemoModal(null, btn.getAttribute('data-demo-topic'));
+    });
+  });
+
   if (closeBtn) closeBtn.addEventListener('click', closeDemoModal);
   if (backdrop) backdrop.addEventListener('click', closeDemoModal);
 
@@ -571,14 +730,20 @@ function initForms() {
       e.preventDefault();
       const name = document.getElementById('pop-name')?.value || 'Valued Visitor';
       const phone = document.getElementById('pop-phone')?.value || '';
+      const topic = document.getElementById('pop-topic')?.value || '';
 
       popupForm.style.display = 'none';
       if (modalSuccess) modalSuccess.classList.remove('hidden');
 
-      showToast(`Thank you, ${name}! Demo request submitted. We will call you at ${phone}.`);
+      showToast(`Thank you, ${name}! ${topic ? `Your ${topic} request` : 'Your demo request'} has been submitted. We will call you at ${phone}.`);
 
       setTimeout(() => {
         popupForm.reset();
+        const demoModal = document.getElementById('demo-modal');
+        const demoTitle = demoModal?.querySelector('.modal-title-group h3');
+        const demoDescription = demoModal?.querySelector('.modal-title-group p');
+        if (demoTitle) demoTitle.textContent = 'Interested in Demo';
+        if (demoDescription) demoDescription.textContent = 'Please enter your contact details to schedule your demo.';
         popupForm.style.display = 'flex';
         if (modalSuccess) modalSuccess.classList.add('hidden');
         const modal = document.getElementById('demo-modal');
@@ -683,6 +848,34 @@ function initPageTabs() {
   // Expose globally
   window.switchPage = switchPage;
 
+  const scrollToHomeSection = (sectionId) => {
+    const scroll = () => {
+      const target = document.getElementById(sectionId);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    if (!document.getElementById('view-home')?.classList.contains('active')) {
+      switchPage('home');
+      window.setTimeout(scroll, 120);
+    } else {
+      scroll();
+    }
+  };
+
+  document.querySelectorAll('a[href="#solutions"]').forEach(link => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      scrollToHomeSection('solutions');
+    });
+  });
+
+  document.querySelectorAll('a[href="#trusted"]').forEach(link => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      scrollToHomeSection('trusted');
+    });
+  });
+
   // Click listeners on all elements with .page-tab-link
   document.querySelectorAll('.page-tab-link').forEach(link => {
     link.addEventListener('click', (e) => {
@@ -714,7 +907,14 @@ function initPageTabs() {
   // Handle browser back/forward and hash changes
   window.addEventListener('hashchange', () => {
     const hash = window.location.hash.replace(/^#/, '');
-    if (hash) switchPage(hash);
+    if (!hash) return;
+    if (document.getElementById('view-' + hash.toLowerCase())) {
+      switchPage(hash);
+      return;
+    }
+    if (document.getElementById(hash)) {
+      scrollToHomeSection(hash);
+    }
   });
 
   // Initial load check from URL
@@ -771,6 +971,7 @@ function initEliteCarousel() {
         dot.classList.remove('active');
       }
     });
+
   };
 
   // Autoplay handler
@@ -877,6 +1078,16 @@ function initTrustCarousel() {
   let autoplayInterval = null;
   let isAutoplay = true;
 
+  const syncViewportHeight = () => {
+    const activeSlide = slides[currentIndex];
+    if (!activeSlide || !viewport) return;
+
+    const viewportStyle = getComputedStyle(viewport);
+    const borderHeight =
+      parseFloat(viewportStyle.borderTopWidth) + parseFloat(viewportStyle.borderBottomWidth);
+    viewport.style.height = `${Math.ceil(activeSlide.offsetHeight + borderHeight)}px`;
+  };
+
   const updateSlide = (newIndex) => {
     if (newIndex < 0) {
       currentIndex = totalSlides - 1;
@@ -903,6 +1114,8 @@ function initTrustCarousel() {
         dot.classList.remove('active');
       }
     });
+
+    syncViewportHeight();
   };
 
   const startAutoplay = () => {
@@ -971,13 +1184,18 @@ function initTrustCarousel() {
   }
 
   updateSlide(0);
+  slides.forEach((slide) => {
+    const image = slide.querySelector('img');
+    if (image) image.addEventListener('load', syncViewportHeight);
+  });
+  window.addEventListener('resize', syncViewportHeight);
   startAutoplay();
 }
 
 /* ==========================================================================
    13. Animated ERP Hero Controller (Live Clock, Streams & Interactions)
    ========================================================================== */
-function initAnimatedHero() {
+function initErpDashboardStream() {
   // 1. Live ERP Clock
   const clockEl = document.getElementById('erp-live-clock');
   if (clockEl) {
